@@ -1,0 +1,1 @@
+import{i as n,s as o,o as u,u as a}from"./sound.BlHLJwnS.js";const e=document.querySelector("[data-sound-toggle]");if(e){const s=t=>e.setAttribute("aria-pressed",String(!t));s(n()),e.addEventListener("click",()=>{const t=n();t&&a(),o(!t)}),u(s)}
